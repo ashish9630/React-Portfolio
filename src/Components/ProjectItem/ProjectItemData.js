@@ -1,10 +1,10 @@
 export const data = [
   {
     id: 234,
-    img: "https://res.cloudinary.com/dixdiy3uj/image/upload/v1742382133/Screenshot_5_bqdywf.png",
-    host: "https://abhi-shopping.netlify.app",
-    title: "Shopping cart",
-    github: "https://github.com/Abhishek-Singh2003/Shopping-Website",
+    img: "https://res.cloudinary.com/dixdiy3uj/image/upload/v1756234056/img_1_aw2ctw.png",
+    host: "https://best-vibe.netlify.app/",
+    title: "Best Vibe",
+    github: "https://github.com/ashish9630/Best-Vibe",
   },
   {
     id: 18,

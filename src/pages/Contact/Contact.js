@@ -32,56 +32,56 @@ function Contact() {
                 onMouseLeave={() => setHover(false)}
               >
                 <a
-                  href="https://github.com/Abhishek-Singh2003"
+                  href="https://github.com/ashish9630"
                   target="_blank"
                   className="github-icon1"
                 >
                   <AiFillGithub className="github" />
                 </a>
                 <a
-                  href="https://github.com/Abhishek-Singh2003"
+                  href="https://github.com/ashish9630"
                   target="_blank"
                   className="github-icon2"
                 >
                   <AiFillGithub className="github" />
                 </a>
                 <a
-                  href="https://github.com/Abhishek-Singh2003"
+                  href="https://github.com/ashish9630"
                   target="_blank"
                   className="github-icon3"
                 >
                   <AiFillGithub className="github" />
                 </a>
                 <a
-                  href="https://github.com/Abhishek-Singh2003"
+                  href="https://github.com/ashish9630"
                   target="_blank"
                   className="github-icon4"
                 >
                   <AiFillGithub className="github" />
                 </a>
                 <a
-                  href="https://www.facebook.com/your-profile" // Replace with your Facebook profile URL
+                  href="https://www.facebook.com/sincere.ashish.7?locale=hi_IN" // Replace with your Facebook profile URL
                   target="_blank"
                   className="fb-icon1"
                 >
                   <BsFacebook className="fb" />
                 </a>
                 <a
-                  href="https://www.facebook.com/your-profile" // Replace with your Facebook profile URL
+                  href="https://www.facebook.com/sincere.ashish.7?locale=hi_IN" // Replace with your Facebook profile URL
                   target="_blank"
                   className="fb-icon2"
                 >
                   <BsFacebook className="fb" />
                 </a>
                 <a
-                  href="https://www.facebook.com/your-profile" // Replace with your Facebook profile URL
+                  href="https://www.facebook.com/sincere.ashish.7?locale=hi_IN" // Replace with your Facebook profile URL
                   target="_blank"
                   className="fb-icon3"
                 >
                   <BsFacebook className="fb" />
                 </a>
                 <a
-                  href="https://www.facebook.com/your-profile" // Replace with your Facebook profile URL
+                  href="https://www.facebook.com/sincere.ashish.7?locale=hi_IN" // Replace with your Facebook profile URL
                   target="_blank"
                   className="fb-icon4"
                 >
@@ -90,14 +90,14 @@ function Contact() {
                 <div className="sircle2">
                   <div className="sircle3">
                     <a
-                      href="https://www.linkedin.com/in/abhishek-singh-315721281?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+                      href="https://www.linkedin.com/in/a-k-gupta-21a601307/"
                       target="_blank"
                       className="linkedin-icon1"
                     >
                       <AiFillLinkedin className="linkedin" />
                     </a>
                     <a
-                      href="https://www.linkedin.com/in/abhishek-singh-315721281?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+                      href="https://www.linkedin.com/in/a-k-gupta-21a601307/"
                       target="_blank"
                       className="linkedin-icon2"
                     >
@@ -105,7 +105,7 @@ function Contact() {
                     </a>
                     <div className="sircle4">
                       <a
-                        href="https://github.com/Abhishek-Singh2003"
+                        href="https://github.com/ashish9630"
                         target="_blank"
                         className="github-icon-center"
                       >
@@ -119,14 +119,14 @@ function Contact() {
                 <h2>Socials</h2>
                 <div className="socials">
                   <a
-                    href="https://github.com/Abhishek-Singh2003"
+                    href="https://github.com/ashish9630"
                     target="_blank"
                     className="githib-link"
                   >
                     <AiFillGithub className="soc-icon github" />{" "}
                   </a>
                   <a
-                    href="https://www.linkedin.com/in/abhishek-singh-315721281?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+                    href="https://www.linkedin.com/in/a-k-gupta-21a601307/"
                     target="_blank"
                   >
                     <AiFillLinkedin className="soc-icon linkdin" />{" "}
@@ -135,11 +135,11 @@ function Contact() {
                 <div className="email-phone-cont">
                   <div className="phone">
                     <PhoneIcon className="phone-icon" />
-                    <p>(+91) 9165946929</p>
+                    <p>(+91) 9630853908</p>
                   </div>
                   <div className="email">
                     <EmailIcon className="email-icon" />
-                    <p className="email-p">abhisheksingh13722@gmail.com</p>
+                    <p className="email-p">akg101552@gmail.com</p>
                   </div>
                 </div>
               </div>

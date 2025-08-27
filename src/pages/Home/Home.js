@@ -30,7 +30,7 @@ function Home() {
         <Container className='home-cont'>
           <div className='home-main-content'>
             <div ref={textRef} className='home-text'>
-              <h3>Hi, I'm Abhi,</h3>
+              <h3>Hi, I'm Ashish,</h3>
               <h1>
                 <span className='o'>F</span>
                 <span>u</span>
@@ -72,7 +72,7 @@ function Home() {
       <div ref={greenDivRef} className='green-div'></div>
       <div ref={blackDivRef} className='black-div'>
         {" "}
-        <h1>Abhishek Singh</h1>
+        <h1>Ashish Gupta</h1>
       </div>
     </div>
   );

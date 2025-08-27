@@ -19,7 +19,7 @@ function About() {
             </div>
             <div className='about-p'>
               <p>
-                Hi, I'm Abhishek Singh, a Full Stack Web Developer from Rewa, India. I specialize in creating responsive websites with HTML, CSS, JavaScript, Bootstrap, and Angular. On the backend, I work with Java ,Spring Boot, MySQL, Oracle, and REST APIs.
+                Hi, I'm Ashish Gupta, a Full Stack Python Developer from Rewa, India. I specialize in creating responsive websites with HTML, CSS, JavaScript, Bootstrap, and Angular. On the backend, I work with Python ,Django, MySQL, MongoDB, and REST APIs.
 
 
               </p>
@@ -28,12 +28,12 @@ function About() {
               <div className='about-list'>
                 <div className='about-list-item'>
                   <h5>Name</h5> <tag className='name-colon'>:</tag>
-                  <p>Abhishek Singh</p>
+                  <p>Ashish Gupta</p>
                 </div>
 
                 <div className='about-list-item'>
                   <h5>Age </h5> <tag className='age-colon'>:</tag>
-                  <p>21</p>
+                  <p>23</p>
                 </div>
 
                 <div className='about-list-item'>
@@ -43,12 +43,12 @@ function About() {
 
                 <div className='about-list-item'>
                   <h5>Phone</h5> <tag className='phone-colon'>:</tag>{" "}
-                  <p>(+91) 9165946929</p>
+                  <p>(+91) 9630853908</p>
                 </div>
 
                 <div className='about-list-item'>
                   <h5>Email</h5> <tag className='email-colon'>:</tag>{" "}
-                  <p>abhisheksingh13722@gmail.com</p>
+                  <p>akg101552@gmail.com</p>
                 </div>
               </div>
             </div>
