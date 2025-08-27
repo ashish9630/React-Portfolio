@@ -1,11 +1,11 @@
 
 ```markdown
-# 👨‍💻 Abhishek Singh - React Developer Portfolio
+# 👨‍💻 Ashish Gupta - React Developer Portfolio
 
 Welcome to my personal developer portfolio built using **React.js**!  
 This is a modern, responsive, and dynamic web application that showcases my skills, projects, and professional background with smooth UI and animation.
 
-🌐 **Live Preview:** [abhi2003.netlify.app](https://abhi2003.netlify.app/)
+🌐 **Live Preview:** [ashish9630.netlify.app](https://ashish9630.netlify.app/)  
 
 ---
 
@@ -32,9 +32,7 @@ This is a modern, responsive, and dynamic web application that showcases my skil
 
 ## 📁 Folder Structure
 
-```
-
-abhi2003-portfolio/
+React-Portfolio/
 ┣ 📜 package.json
 ┣ 📜 public/
 ┃ ┗ 📜 index.html
@@ -44,7 +42,6 @@ abhi2003-portfolio/
 ┃ ┣ 📂 components/
 ┃ ┣ 📂 assets/
 ┃ ┗ 📜 App.css
-
 ````
 
 ---
@@ -75,9 +72,9 @@ npm start
 
 ## 📬 Contact Me
 
-* 🔗 [Portfolio](https://abhi2003.netlify.app/)
-* 📧 Email: [abhishekofficial2003@gmail.com](mailto:abhishekofficial2003@gmail.com)
-* 💼 LinkedIn: [linkedin.com/in/abhishek-singh2003](https://linkedin.com/in/abhishek-singh2003)
+* 🔗 [Portfolio](https://ashish-react-portfolio.netlify.app/)
+* 📧 Email: [akg101552@gmail.com](mailto:akg101552@gmail.com)
+* 💼 LinkedIn: [linkedin.com/in/Ashish-Gupta](https://www.linkedin.com/in/a-k-gupta-21a601307/)
 
 ---
 
